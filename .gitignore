@@ -1,0 +1,27 @@
+# STM32CubeIDE / Eclipse metadata and generated output
+.metadata/
+.settings/
+Debug/
+Release/
+build/
+Build/
+*.launch
+
+# Compiler and linker artefacts
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.d
+*.su
+*.cyclo
+*.log
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
